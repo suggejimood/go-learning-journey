@@ -1,9 +1,3 @@
-# 02 · Control Flow
-
-## 🇬🇧 English
-
-_Notes coming soon._
-
-## 🇹🇷 Türkçe
+# 02 · Kontrol Akışı
 
 _Notlar yakında._

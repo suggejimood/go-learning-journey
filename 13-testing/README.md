@@ -1,9 +1,3 @@
-# 13 · Testing
-
-## 🇬🇧 English
-
-_Notes coming soon._
-
-## 🇹🇷 Türkçe
+# 13 · Test
 
 _Notlar yakında._

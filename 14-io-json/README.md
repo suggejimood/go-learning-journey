@@ -1,9 +1,3 @@
-# 14 · Io Json
-
-## 🇬🇧 English
-
-_Notes coming soon._
-
-## 🇹🇷 Türkçe
+# 14 · I/O ve JSON
 
 _Notlar yakında._

@@ -1,9 +1,3 @@
-# 08 · Errors
-
-## 🇬🇧 English
-
-_Notes coming soon._
-
-## 🇹🇷 Türkçe
+# 08 · Hata Yönetimi
 
 _Notlar yakında._

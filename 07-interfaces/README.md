@@ -1,9 +1,3 @@
-# 07 · Interfaces
-
-## 🇬🇧 English
-
-_Notes coming soon._
-
-## 🇹🇷 Türkçe
+# 07 · Interface'ler
 
 _Notlar yakında._

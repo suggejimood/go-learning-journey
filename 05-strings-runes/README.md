@@ -1,9 +1,3 @@
-# 05 · Strings Runes
-
-## 🇬🇧 English
-
-_Notes coming soon._
-
-## 🇹🇷 Türkçe
+# 05 · String ve Rune
 
 _Notlar yakında._

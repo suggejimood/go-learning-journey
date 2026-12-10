@@ -1,9 +1,3 @@
-# 15 · Time
-
-## 🇬🇧 English
-
-_Notes coming soon._
-
-## 🇹🇷 Türkçe
+# 15 · Zaman (time)
 
 _Notlar yakında._

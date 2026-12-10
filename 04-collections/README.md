@@ -1,9 +1,3 @@
-# 04 · Collections
-
-## 🇬🇧 English
-
-_Notes coming soon._
-
-## 🇹🇷 Türkçe
+# 04 · Koleksiyonlar (Array, Slice, Map)
 
 _Notlar yakında._

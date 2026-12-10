@@ -1,9 +1,3 @@
-# 12 · Concurrency Patterns
-
-## 🇬🇧 English
-
-_Notes coming soon._
-
-## 🇹🇷 Türkçe
+# 12 · Eşzamanlılık Desenleri
 
 _Notlar yakında._

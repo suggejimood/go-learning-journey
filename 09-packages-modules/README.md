@@ -1,9 +1,3 @@
-# 09 · Packages Modules
-
-## 🇬🇧 English
-
-_Notes coming soon._
-
-## 🇹🇷 Türkçe
+# 09 · Paketler ve Modüller
 
 _Notlar yakında._

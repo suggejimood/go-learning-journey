@@ -1,9 +1,3 @@
-# 01 · Basics
-
-## 🇬🇧 English
-
-_Notes coming soon._
-
-## 🇹🇷 Türkçe
+# 01 · Temeller
 
 _Notlar yakında._

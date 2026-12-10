@@ -1,9 +1,3 @@
-# 06 · Structs Methods
-
-## 🇬🇧 English
-
-_Notes coming soon._
-
-## 🇹🇷 Türkçe
+# 06 · Struct ve Metotlar
 
 _Notlar yakında._

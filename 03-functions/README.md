@@ -1,9 +1,3 @@
-# 03 · Functions
-
-## 🇬🇧 English
-
-_Notes coming soon._
-
-## 🇹🇷 Türkçe
+# 03 · Fonksiyonlar
 
 _Notlar yakında._

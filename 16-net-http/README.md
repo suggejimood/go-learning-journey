@@ -1,9 +1,3 @@
-# 16 · Net Http
-
-## 🇬🇧 English
-
-_Notes coming soon._
-
-## 🇹🇷 Türkçe
+# 16 · HTTP (net/http)
 
 _Notlar yakında._

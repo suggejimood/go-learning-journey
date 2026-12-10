@@ -1,9 +1,3 @@
-# 11 · Concurrency Basics
-
-## 🇬🇧 English
-
-_Notes coming soon._
-
-## 🇹🇷 Türkçe
+# 11 · Eşzamanlılık Temelleri
 
 _Notlar yakında._
