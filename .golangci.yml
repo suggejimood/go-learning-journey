@@ -6,6 +6,11 @@ linters:
     - misspell
     - revive
     - gocritic
+  exclusions:
+    rules:
+      # doc.go files intentionally have no package comment
+      - linters: [revive]
+        text: "package-comments"
 
 formatters:
   enable:
