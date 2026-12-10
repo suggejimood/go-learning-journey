@@ -1,4 +1,4 @@
-.PHONY: fmt vet lint test race bench cover
+.PHONY: fmt vet lint test examples race bench cover
 
 fmt:
 	gofmt -s -w .
@@ -11,6 +11,9 @@ lint:
 
 test:
 	go test ./...
+
+examples:
+	go test -run Example -v ./...
 
 race:
 	go test -race ./...

@@ -35,7 +35,8 @@ Go dilini konu konu ele alan bir öğrenme reposu. Her konu kendi paketi olarak 
 ## Çalıştırma
 
 ```bash
-make test    # go test ./...
-make race    # race detector ile
-make lint    # golangci-lint
+make test      # go test ./...
+make examples  # Example fonksiyonlarını -v ile çalıştırır
+make race      # race detector ile
+make lint      # golangci-lint
 ```
