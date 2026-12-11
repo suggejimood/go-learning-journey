@@ -1,13 +1,10 @@
 package controlflow
 
-func FirstNegative(n []int) int {
-	var firstNegative int
-
-	for i := 0; i < len(n); i++ {
-		if n[i] < 0 {
-			firstNegative = n[i]
+func FirstNegative(nums []int) int {
+	for i, v := range nums {
+		if v < 0 {
+			return i
 		}
 	}
-
-	return firstNegative
+	return -1
 }
