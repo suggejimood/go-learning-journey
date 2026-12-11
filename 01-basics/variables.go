@@ -13,8 +13,8 @@ func ZeroValues() string {
 }
 
 func DeclarationStyles() string {
-	var name string = "Mehmet"
-	var age = 28
+	var name = "Mehmet"
+	var age int = 28
 	height := 186
 
 	return fmt.Sprintf("Name: %s, Age: %d, Height: %d", name, age, height)
