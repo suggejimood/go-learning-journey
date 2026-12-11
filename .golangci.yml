@@ -11,6 +11,9 @@ linters:
       # doc.go files intentionally have no package comment
       - linters: [revive]
         text: "package-comments"
+      # doc comments on exported identifiers are optional in this repo
+      - linters: [revive]
+        text: "should have comment|comment on exported"
 
 formatters:
   enable:
