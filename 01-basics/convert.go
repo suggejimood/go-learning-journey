@@ -10,5 +10,5 @@ func TruncateToInt(f float64) int {
 
 func IntToString(i int) string {
 	return strconv.Itoa(i)
-	//return fmt.Sprintf("%v", i)
+	// return fmt.Sprintf("%v", i)
 }
