@@ -4,15 +4,15 @@ Struct tanımlama, constructor deseni, value ve pointer receiver, composition, e
 
 ## İçerik
 
-| Dosya | Tanımlar | Açıklama |
-|---|---|---|
-| `employee.go` | `Employee`, `NewEmployee`, `FullName`, `Deactivate`, `Raise` | Constructor, value ve pointer receiver |
-| `address.go` | `Address`, `FullAddress`, `Customer`, `ShippingLabel` | Composition: struct içinde struct |
-| `base-model.go` | `BaseModel`, `Touch` | Ortak alanlar ve pointer receiver'lı method |
-| `product.go` | `Product` | `BaseModel`'i embed eder |
-| `user.go` | `User` | `BaseModel`'i embed eder |
-| `point.go` | `Point`, `SamePoint` | `==` ile struct karşılaştırma |
-| `api-user.go` | `APIUser` | JSON struct tag'leri |
+| Dosya           | Tanımlar                                                     | Açıklama                                    |
+| --------------- | ------------------------------------------------------------ | ------------------------------------------- |
+| `employee.go`   | `Employee`, `NewEmployee`, `FullName`, `Deactivate`, `Raise` | Constructor, value ve pointer receiver      |
+| `address.go`    | `Address`, `FullAddress`, `Customer`, `ShippingLabel`        | Composition: struct içinde struct           |
+| `base-model.go` | `BaseModel`, `Touch`                                         | Ortak alanlar ve pointer receiver'lı method |
+| `product.go`    | `Product`                                                    | `BaseModel`'i embed eder                    |
+| `user.go`       | `User`                                                       | `BaseModel`'i embed eder                    |
+| `point.go`      | `Point`, `SamePoint`                                         | `==` ile struct karşılaştırma               |
+| `api-user.go`   | `APIUser`                                                    | JSON struct tag'leri                        |
 
 ## Öğrendiklerim
 
