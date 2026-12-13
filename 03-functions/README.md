@@ -4,18 +4,18 @@
 
 ## İçerik
 
-| Dosya | Tanımlar | Açıklama |
-|---|---|---|
-| `divide.go` | `Divide` | `(sonuç, error)` döndürme |
-| `min-max.go` | `MinMax` | Named return value'lar ve variadic parametre |
-| `sum.go` | `Sum` | Variadic toplam |
-| `factorial.go` | `Factorial`, `FactorialRecursive` | Döngülü ve recursive faktöriyel |
-| `fibonacci.go` | `Fibonacci`, `FibonacciMemo` | Recursive ve memoization'lı Fibonacci |
-| `apply.go` | `Apply` | Function'ı parametre olarak alma |
-| `counter.go` | `NewCounter` | Closure ile durum tutan function |
-| `calculator.go` | `Operation`, `Calculate` | Function type ve function değerli map |
-| `mathlib.go` | `Average`, `Median`, `Mode`, `Power`, `GCD`, `LCM`, `IsPrime` | Bölüm projesi: matematik kütüphanesi |
-| `compose.go` | `Compose`, `Memoize` | Ekstra: function birleştirme ve genel memoization |
+| Dosya           | Tanımlar                                                      | Açıklama                                          |
+| --------------- | ------------------------------------------------------------- | ------------------------------------------------- |
+| `divide.go`     | `Divide`                                                      | `(sonuç, error)` döndürme                         |
+| `min-max.go`    | `MinMax`                                                      | Named return value'lar ve variadic parametre      |
+| `sum.go`        | `Sum`                                                         | Variadic toplam                                   |
+| `factorial.go`  | `Factorial`, `FactorialRecursive`                             | Döngülü ve recursive faktöriyel                   |
+| `fibonacci.go`  | `Fibonacci`, `FibonacciMemo`                                  | Recursive ve memoization'lı Fibonacci             |
+| `apply.go`      | `Apply`                                                       | Function'ı parametre olarak alma                  |
+| `counter.go`    | `NewCounter`                                                  | Closure ile durum tutan function                  |
+| `calculator.go` | `Operation`, `Calculate`                                      | Function type ve function değerli map             |
+| `mathlib.go`    | `Average`, `Median`, `Mode`, `Power`, `GCD`, `LCM`, `IsPrime` | Bölüm projesi: matematik kütüphanesi              |
+| `compose.go`    | `Compose`, `Memoize`                                          | Ekstra: function birleştirme ve genel memoization |
 
 ## Öğrendiklerim
 
