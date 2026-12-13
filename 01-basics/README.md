@@ -4,14 +4,14 @@ Variable declaration biçimleri, temel type'lar, zero value'lar, constant'lar, i
 
 ## İçerik
 
-| Dosya | Tanımlar | Açıklama |
-|---|---|---|
-| `variables.go` | `ZeroValues`, `DeclarationStyles` | Zero value'lar ve üç declaration biçimi (`var T = v`, `var = v`, `:=`) |
-| `constants.go` | `AppName`, `Version`, `DefaultPort`, `AppInfo` | Typed ve untyped constant'lar |
-| `types.go` | `Celsius`, `Fahrenheit`, `CToF`, `FToC` | float64 tabanlı yeni type'lar ve aralarında conversion |
-| `convert.go` | `TruncateToInt`, `IntToString` | float64 → int ve int → string conversion |
-| `weekday.go` | `Weekday`, `String`, `IsWeekend` | iota ile typed enum ve `fmt.Stringer` |
-| `logger.go` | `LogLevel`, `FormatLog`, `ShouldLog`, `Log` | Bölüm projesi: seviyeli basit logger |
+| Dosya          | Tanımlar                                       | Açıklama                                                               |
+| -------------- | ---------------------------------------------- | ---------------------------------------------------------------------- |
+| `variables.go` | `ZeroValues`, `DeclarationStyles`              | Zero value'lar ve üç declaration biçimi (`var T = v`, `var = v`, `:=`) |
+| `constants.go` | `AppName`, `Version`, `DefaultPort`, `AppInfo` | Typed ve untyped constant'lar                                          |
+| `types.go`     | `Celsius`, `Fahrenheit`, `CToF`, `FToC`        | float64 tabanlı yeni type'lar ve aralarında conversion                 |
+| `convert.go`   | `TruncateToInt`, `IntToString`                 | float64 → int ve int → string conversion                               |
+| `weekday.go`   | `Weekday`, `String`, `IsWeekend`               | iota ile typed enum ve `fmt.Stringer`                                  |
+| `logger.go`    | `LogLevel`, `FormatLog`, `ShouldLog`, `Log`    | Bölüm projesi: seviyeli basit logger                                   |
 
 ## Öğrendiklerim
 
