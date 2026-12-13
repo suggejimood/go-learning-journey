@@ -4,17 +4,17 @@ Array'in value type olması, slice'ın iç yapısı (pointer, len, cap), `make`,
 
 ## İçerik
 
-| Dosya | Tanımlar | Açıklama |
-|---|---|---|
-| `identity-matrix.go` | `IdentityMatrix` | `[3][3]int` array ve zero value |
-| `modif-array.go` | `ModifyArray`, `ModifyArrayPtr` | Array'in kopyalanması ve pointer ile değiştirme |
-| `cap-growth.go` | `CapGrowth` | `append` sırasında capacity'nin büyümesi |
-| `make-info.go` | `MakeInfo` | `make` ile len ve cap |
-| `remove-at.go` | `RemoveAt` | Orijinali bozmadan eleman silme |
-| `search.go` | `Reverse`, `Contains`, `IndexOf` | Slice üzerinde arama ve ters çevirme |
-| `words.go` | `WordFrequency`, `SortedKeys`, `GroupByLength` | Map ile sayma, sıralı key'ler ve gruplama |
-| `subslice.go` | `SafeSubSlice` | Full slice expression ile güvenli sub-slice |
-| `pointers.go` | `Double`, `Swap` | Pointer ile değiştirme ve nil kontrolü |
+| Dosya                | Tanımlar                                       | Açıklama                                        |
+| -------------------- | ---------------------------------------------- | ----------------------------------------------- |
+| `identity-matrix.go` | `IdentityMatrix`                               | `[3][3]int` array ve zero value                 |
+| `modif-array.go`     | `ModifyArray`, `ModifyArrayPtr`                | Array'in kopyalanması ve pointer ile değiştirme |
+| `cap-growth.go`      | `CapGrowth`                                    | `append` sırasında capacity'nin büyümesi        |
+| `make-info.go`       | `MakeInfo`                                     | `make` ile len ve cap                           |
+| `remove-at.go`       | `RemoveAt`                                     | Orijinali bozmadan eleman silme                 |
+| `search.go`          | `Reverse`, `Contains`, `IndexOf`               | Slice üzerinde arama ve ters çevirme            |
+| `words.go`           | `WordFrequency`, `SortedKeys`, `GroupByLength` | Map ile sayma, sıralı key'ler ve gruplama       |
+| `subslice.go`        | `SafeSubSlice`                                 | Full slice expression ile güvenli sub-slice     |
+| `pointers.go`        | `Double`, `Swap`                               | Pointer ile değiştirme ve nil kontrolü          |
 
 ## Öğrendiklerim
 
