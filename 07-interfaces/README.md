@@ -4,11 +4,11 @@
 
 ## İçerik
 
-| Dosya | Tanımlar | Açıklama |
-|---|---|---|
-| `shape.go` | `Shape`, `Rectangle`, `Circle`, `Triangle`, `TotalArea`, `Describe`, `AsCircle` | Interface, polymorphism, type switch ve type assertion |
-| `notifier.go` | `Notifier`, `EmailNotifier`, `SMSNotifier`, `PushNotifier`, `NotifyAll` | Tek method'lu küçük interface |
-| `storage.go` | `Saver`, `Loader`, `Storage`, `MemoryStorage`, `ErrNotFound` | Interface embedding ve map tabanlı uygulama |
+| Dosya         | Tanımlar                                                                        | Açıklama                                               |
+| ------------- | ------------------------------------------------------------------------------- | ------------------------------------------------------ |
+| `shape.go`    | `Shape`, `Rectangle`, `Circle`, `Triangle`, `TotalArea`, `Describe`, `AsCircle` | Interface, polymorphism, type switch ve type assertion |
+| `notifier.go` | `Notifier`, `EmailNotifier`, `SMSNotifier`, `PushNotifier`, `NotifyAll`         | Tek method'lu küçük interface                          |
+| `storage.go`  | `Saver`, `Loader`, `Storage`, `MemoryStorage`, `ErrNotFound`                    | Interface embedding ve map tabanlı uygulama            |
 
 ## Öğrendiklerim
 
