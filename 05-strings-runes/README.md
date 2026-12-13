@@ -4,18 +4,18 @@ Byte ve rune farkı, UTF-8, `strings`, `strconv`, `unicode`, `fmt` verb'leri, `r
 
 ## İçerik
 
-| Dosya | Tanımlar | Açıklama |
-|---|---|---|
-| `rune-info.go` | `RuneInfo` | Byte ve rune sayısı |
-| `reverse.go` | `ReverseString`, `IsPalindrome` | Rune bazlı ters çevirme ve palindrom |
-| `join.go` | `JoinCSVPlus`, `JoinCSVBuilder` | `+` ile ve `strings.Builder` ile birleştirme |
-| `case.go` | `ToUpperTR` | Türkçe kurallarla büyük harf |
-| `parse.go` | `ParseKeyValue`, `ParseQuantity`, `ParsePrice`, `ParseFlag` | `strings.Cut` ve `strconv` ile parse |
-| `format.go` | `FormatRow`, `CountCategories` | `fmt` hizalama ve `unicode` kategorileri |
-| `validate.go` | `IsValidEmail`, `IsValidTRPhone`, `FindProductCodes` | `regexp` ile doğrulama ve arama |
-| `invoice.go` | `Invoice`, `InvoiceItem`, `RenderInvoice` | `text/template` ile fatura metni |
-| `env.go` | `ParseEnv`, `GetString`, `GetInt`, `GetBool` | Bölüm projesi: `.env` config parser |
-| `cipher.go` | `Caesar`, `Slugify` | Ekstra: Türk alfabesiyle şifreleme ve slug |
+| Dosya          | Tanımlar                                                    | Açıklama                                     |
+| -------------- | ----------------------------------------------------------- | -------------------------------------------- |
+| `rune-info.go` | `RuneInfo`                                                  | Byte ve rune sayısı                          |
+| `reverse.go`   | `ReverseString`, `IsPalindrome`                             | Rune bazlı ters çevirme ve palindrom         |
+| `join.go`      | `JoinCSVPlus`, `JoinCSVBuilder`                             | `+` ile ve `strings.Builder` ile birleştirme |
+| `case.go`      | `ToUpperTR`                                                 | Türkçe kurallarla büyük harf                 |
+| `parse.go`     | `ParseKeyValue`, `ParseQuantity`, `ParsePrice`, `ParseFlag` | `strings.Cut` ve `strconv` ile parse         |
+| `format.go`    | `FormatRow`, `CountCategories`                              | `fmt` hizalama ve `unicode` kategorileri     |
+| `validate.go`  | `IsValidEmail`, `IsValidTRPhone`, `FindProductCodes`        | `regexp` ile doğrulama ve arama              |
+| `invoice.go`   | `Invoice`, `InvoiceItem`, `RenderInvoice`                   | `text/template` ile fatura metni             |
+| `env.go`       | `ParseEnv`, `GetString`, `GetInt`, `GetBool`                | Bölüm projesi: `.env` config parser          |
+| `cipher.go`    | `Caesar`, `Slugify`                                         | Ekstra: Türk alfabesiyle şifreleme ve slug   |
 
 ## Öğrendiklerim
 
