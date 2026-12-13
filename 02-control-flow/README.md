@@ -4,20 +4,20 @@ if/else, short statement'lı if, switch'in iki biçimi, `for`'un tüm kullanıml
 
 ## İçerik
 
-| Dosya | Tanımlar | Açıklama |
-|---|---|---|
-| `if.go` | `Grade` | if/else if zinciriyle puanı harf notuna çevirme |
-| `switch.go` | `GradeSwitch` | Aynı iş, tag'siz (expressionless) switch ile |
-| `day.go` | `DayType` | Değerli switch, bir case'te birden fazla değer |
-| `fizzbuzz.go` | `FizzBuzz` | Birbirini dışlayan koşullar, `strconv.Itoa` |
-| `sum-classic.go` | `SumClassic` | Üç parçalı `for` |
-| `sum-while.go` | `SumWhile` | While tarzı `for koşul { }` |
-| `sum-infinite.go` | `SumInfinite` | Sonsuz `for { }` + `break` |
-| `first-negative.go` | `FirstNegative` | `range` ve erken `return` |
-| `sum-odd.go` | `SumOdd` | `continue` ile eleman atlama |
-| `has-access.go` | `HasAccess` | Short statement'lı if ve comma ok kalıbı |
-| `find-pair.go` | `FindPair` | Toplamı hedef sayıya eşit çifti bulma |
-| `count-down.go` | `Countdown` | Geri sayım |
+| Dosya               | Tanımlar        | Açıklama                                        |
+| ------------------- | --------------- | ----------------------------------------------- |
+| `if.go`             | `Grade`         | if/else if zinciriyle puanı harf notuna çevirme |
+| `switch.go`         | `GradeSwitch`   | Aynı iş, tag'siz (expressionless) switch ile    |
+| `day.go`            | `DayType`       | Değerli switch, bir case'te birden fazla değer  |
+| `fizzbuzz.go`       | `FizzBuzz`      | Birbirini dışlayan koşullar, `strconv.Itoa`     |
+| `sum-classic.go`    | `SumClassic`    | Üç parçalı `for`                                |
+| `sum-while.go`      | `SumWhile`      | While tarzı `for koşul { }`                     |
+| `sum-infinite.go`   | `SumInfinite`   | Sonsuz `for { }` + `break`                      |
+| `first-negative.go` | `FirstNegative` | `range` ve erken `return`                       |
+| `sum-odd.go`        | `SumOdd`        | `continue` ile eleman atlama                    |
+| `has-access.go`     | `HasAccess`     | Short statement'lı if ve comma ok kalıbı        |
+| `find-pair.go`      | `FindPair`      | Toplamı hedef sayıya eşit çifti bulma           |
+| `count-down.go`     | `Countdown`     | Geri sayım                                      |
 
 ## Öğrendiklerim
 
