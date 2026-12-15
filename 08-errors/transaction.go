@@ -12,3 +12,7 @@ type TransactionError struct {
 func (e *TransactionError) Error() string {
 	return fmt.Sprintf("%s işlemi başarısız (hesap %s, tutar %.2f): %v", e.Op, e.AccountID, e.Amount, e.Err)
 }
+
+func (e *TransactionError) Unwrap() error {
+	return e.Err
+}
