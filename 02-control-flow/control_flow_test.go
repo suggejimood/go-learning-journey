@@ -111,3 +111,21 @@ func TestFindPair(t *testing.T) {
 		t.Error("çift bulunmamalıydı")
 	}
 }
+
+func TestCountdown(t *testing.T) {
+	tests := []struct {
+		n    int
+		want []int
+	}{
+		{3, []int{3, 2, 1}},
+		{1, []int{1}},
+		{0, []int{}},
+		{-2, []int{}},
+	}
+
+	for _, tt := range tests {
+		if got := Countdown(tt.n); !slices.Equal(got, tt.want) {
+			t.Errorf("Countdown(%d) = %v, want %v", tt.n, got, tt.want)
+		}
+	}
+}

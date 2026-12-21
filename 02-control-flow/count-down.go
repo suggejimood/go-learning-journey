@@ -1,11 +1,10 @@
 package controlflow
 
 func Countdown(n int) []int {
-	var result []int
+	result := make([]int, 0, max(n, 0))
 
-	for n >= 0 {
-		result = append(result, n)
-		n--
+	for i := range n {
+		result = append(result, n-i)
 	}
 
 	return result
