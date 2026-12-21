@@ -19,11 +19,11 @@ Go dilini konu konu ele alan bir öğrenme reposu. Her konu kendi paketi olarak 
 | 09 | [Paketler ve Modüller](./09-packages-modules) | Alt paket, exported / unexported, `internal`, `init` sırası | ✅ |
 | 10 | [Generics](./10-generics) | Type parameter, constraint, `comparable`, `cmp.Ordered`, generic Stack ve Set | ✅ |
 | 11 | [Eşzamanlılık Temelleri](./11-concurrency-basics) | Goroutine, channel, WaitGroup, Mutex / RWMutex, atomic, `sync.Once` | ✅ |
-| 12 | [Eşzamanlılık Desenleri](./12-concurrency-patterns) | Worker pool, fan-in, pipeline, semaphore (`select` / `context` kısmı eksik) | 🟡 |
+| 12 | [Eşzamanlılık Desenleri](./12-concurrency-patterns) | Worker pool, fan-in, pipeline, semaphore, `select`, `context`, graceful shutdown, rate limiter | ✅ |
 | 13 | [Test](./13-testing) | Table-driven test, `t.Helper`, `t.TempDir`, benchmark, fuzzing, fake | ✅ |
 | 14 | [I/O ve JSON](./14-io-json) | Dosya okuma / yazma, `io.Reader`, JSON, özel `MarshalJSON`, `flag` | ✅ |
 | 15 | [Zaman (time)](./15-time) | Biçimlendirme, saat dilimi, yaş ve iş günü hesabı | ✅ |
-| 16 | [HTTP (net/http)](./16-net-http) | Sunucu, middleware, JSON API, `httptest`, graceful shutdown | ⬜ |
+| 16 | [HTTP (net/http)](./16-net-http) | Go 1.22 routing, middleware, kişi yöneticisi REST API, `httptest`, graceful shutdown | ✅ |
 
 ✅ tamamlandı · 🟡 kısmen · ⬜ henüz başlanmadı
 
